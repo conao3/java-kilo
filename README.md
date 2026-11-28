@@ -18,6 +18,10 @@ javac Kilo.java
 java Kilo
 ```
 
+<img src="images/welcome.png" alt="Kilo showing the welcome message, with the cursor moved by the arrow keys" width="836">
+
+The startup screen after moving the cursor with the arrow keys, captured in the foot terminal with its default colors.
+
 ## Controls
 
 - Arrow keys: Move cursor
