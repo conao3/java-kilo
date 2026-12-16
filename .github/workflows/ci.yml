@@ -1,0 +1,32 @@
+name: CI
+
+"on":
+  push:
+    branches: [master]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: Compile with warnings as errors
+        run: javac --release 11 -Xlint:all -Werror Kilo.java KiloTest.java
+      - name: Run unit tests
+        run: java KiloTest
+      - name: Run CLI and pseudoterminal tests
+        run: python3 tests/pty_test.py
