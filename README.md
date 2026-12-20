@@ -1,8 +1,8 @@
-<p align="center"><img src="docs/assets/banner.png" alt="java-kilo: A small text editor in Java for learning terminal input and output" width="880"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="kilo: A small text editor in Java for learning terminal input and output" width="880"></p>
 <p align="center"><strong>A small text editor in Java for learning terminal input and output</strong></p>
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/java-kilo" alt="License"></a> <a href="https://github.com/conao3/java-kilo/stargazers"><img src="https://img.shields.io/github/stars/conao3/java-kilo?style=flat" alt="GitHub stars"></a></p>
 <p align="center"><a href="#requirements">Requirements</a> | <a href="#build-and-run">Build and Run</a> | <a href="#controls">Controls</a> | <a href="#tests">Tests</a> | <a href="#license">License</a></p>
-<h1>java-kilo</h1>
+<h1>kilo</h1>
 
 A Java implementation of the kilo text editor, following the [Build Your Own Text Editor](https://viewsourcecode.org/snaptoken/kilo/) tutorial.
 
